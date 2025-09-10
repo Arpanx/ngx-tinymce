@@ -40,3 +40,9 @@ testem.log
 # System Files
 .DS_Store
 Thumbs.db
+/.vs/ngx-tinymce/FileContentIndex/5539bfa1-ce7c-482f-afba-1c9374f8b63e.vsidx
+/.vs/ngx-tinymce/v17/.wsuo
+/.vs/ngx-tinymce/v17/DocumentLayout.json
+/.vs/ProjectSettings.json
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json
